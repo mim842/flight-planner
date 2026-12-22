@@ -1,0 +1,6 @@
+streamlit>=1.69,<2
+requests>=2.32
+certifi
+airportsdata>=20250101
+anthropic>=2.24,<3
+tzdata

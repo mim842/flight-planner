@@ -1,0 +1,663 @@
+{
+ "search_metadata": {
+  "google_flights_url": "https://www.google.com/travel/flights"
+ },
+ "price_insights": {
+  "lowest_price": 1945,
+  "price_level": "typical",
+  "typical_price_range": [
+   1550,
+   2400
+  ]
+ },
+ "best_flights": [
+  {
+   "layovers": [
+    {
+     "duration": 227,
+     "name": "Salt Lake City International Airport",
+     "id": "SLC"
+    },
+    {
+     "duration": 241,
+     "name": "Los Angeles International Airport",
+     "id": "LAX"
+    }
+   ],
+   "total_duration": 1708,
+   "price": 1945,
+   "type": "Round trip",
+   "departure_token": "token-0",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2026-12-30 11:02"
+     },
+     "arrival_airport": {
+      "name": "Salt Lake City International Airport",
+      "id": "SLC",
+      "time": "2026-12-30 13:23"
+     },
+     "duration": 201,
+     "airplane": "Airbus A220-100 Passenger",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1532",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 297 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Salt Lake City International Airport",
+      "id": "SLC",
+      "time": "2026-12-30 17:10"
+     },
+     "arrival_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 18:09"
+     },
+     "duration": 119,
+     "airplane": "Boeing 737",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1161",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 117 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 22:10"
+     },
+     "arrival_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-01 08:30"
+     },
+     "duration": 920,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 41",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 1028 kg"
+     ],
+     "overnight": true
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "duration": 242,
+     "name": "Hartsfield-Jackson Atlanta International Airport",
+     "id": "ATL"
+    },
+    {
+     "duration": 77,
+     "name": "Los Angeles International Airport",
+     "id": "LAX"
+    }
+   ],
+   "total_duration": 1658,
+   "price": 1945,
+   "type": "Round trip",
+   "departure_token": "token-1",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2026-12-30 11:52"
+     },
+     "arrival_airport": {
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "id": "ATL",
+      "time": "2026-12-30 14:53"
+     },
+     "duration": 121,
+     "airplane": "Boeing 717",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1682",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "Carbon emissions estimate: 150 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "id": "ATL",
+      "time": "2026-12-30 18:55"
+     },
+     "arrival_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 20:53"
+     },
+     "duration": 298,
+     "airplane": "Boeing 757",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 501",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 402 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 22:10"
+     },
+     "arrival_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-01 08:30"
+     },
+     "duration": 920,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 41",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 1028 kg"
+     ],
+     "overnight": true
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "duration": 68,
+     "name": "Minneapolis-Saint Paul International Airport",
+     "id": "MSP"
+    },
+    {
+     "duration": 90,
+     "name": "Los Angeles International Airport",
+     "id": "LAX"
+    }
+   ],
+   "total_duration": 1500,
+   "price": 1945,
+   "type": "Round trip",
+   "departure_token": "token-2",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2026-12-30 14:30"
+     },
+     "arrival_airport": {
+      "name": "Minneapolis-Saint Paul International Airport",
+      "id": "MSP",
+      "time": "2026-12-30 17:25"
+     },
+     "duration": 175,
+     "airplane": "Airbus A220-100 Passenger",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 2673",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 257 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Minneapolis-Saint Paul International Airport",
+      "id": "MSP",
+      "time": "2026-12-30 18:33"
+     },
+     "arrival_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 20:40"
+     },
+     "duration": 247,
+     "airplane": "Airbus A321neo",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1649",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 214 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    },
+    {
+     "departure_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 22:10"
+     },
+     "arrival_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-01 08:30"
+     },
+     "duration": 920,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 41",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 1028 kg"
+     ],
+     "overnight": true
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "duration": 73,
+     "name": "Hartsfield-Jackson Atlanta International Airport",
+     "id": "ATL"
+    },
+    {
+     "duration": 77,
+     "name": "Los Angeles International Airport",
+     "id": "LAX"
+    }
+   ],
+   "total_duration": 1490,
+   "price": 1945,
+   "type": "Round trip",
+   "departure_token": "token-3",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2026-12-30 14:40"
+     },
+     "arrival_airport": {
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "id": "ATL",
+      "time": "2026-12-30 17:42"
+     },
+     "duration": 122,
+     "airplane": "Airbus A321",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 2709",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 131 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "id": "ATL",
+      "time": "2026-12-30 18:55"
+     },
+     "arrival_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 20:53"
+     },
+     "duration": 298,
+     "airplane": "Boeing 757",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 501",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 402 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 22:10"
+     },
+     "arrival_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-01 08:30"
+     },
+     "duration": 920,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 41",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 1028 kg"
+     ],
+     "overnight": true
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "duration": 263,
+     "name": "Los Angeles International Airport",
+     "id": "LAX"
+    }
+   ],
+   "total_duration": 1410,
+   "price": 1945,
+   "type": "Round trip",
+   "departure_token": "token-4",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2026-12-30 16:00"
+     },
+     "arrival_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 17:47"
+     },
+     "duration": 227,
+     "airplane": "Airbus A319",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1143",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 282 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 22:10"
+     },
+     "arrival_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-01 08:30"
+     },
+     "duration": 920,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 41",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 1028 kg"
+     ],
+     "overnight": true
+    }
+   ]
+  },
+  {
+   "total_duration": 1055,
+   "price": 2825,
+   "type": "Round trip",
+   "departure_token": "token-5",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2026-12-30 20:25"
+     },
+     "arrival_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-01 07:00"
+     },
+     "duration": 1055,
+     "airplane": "Boeing 787",
+     "airline": "United",
+     "travel_class": "Economy",
+     "flight_number": "UA 101",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 1132 kg"
+     ],
+     "overnight": true
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "duration": 330,
+     "name": "San Francisco International Airport",
+     "id": "SFO"
+    }
+   ],
+   "total_duration": 1514,
+   "price": 2829,
+   "type": "Round trip",
+   "departure_token": "token-6",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2026-12-30 12:06"
+     },
+     "arrival_airport": {
+      "name": "San Francisco International Airport",
+      "id": "SFO",
+      "time": "2026-12-30 14:35"
+     },
+     "duration": 269,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "United",
+     "travel_class": "Economy",
+     "flight_number": "UA 2764",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 234 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    },
+    {
+     "departure_airport": {
+      "name": "San Francisco International Airport",
+      "id": "SFO",
+      "time": "2026-12-30 20:05"
+     },
+     "arrival_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-01 06:20"
+     },
+     "duration": 915,
+     "airplane": "Boeing 787",
+     "airline": "United",
+     "travel_class": "Economy",
+     "flight_number": "UA 829",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 847 kg"
+     ],
+     "overnight": true
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "duration": 171,
+     "name": "Los Angeles International Airport",
+     "id": "LAX"
+    },
+    {
+     "duration": 90,
+     "name": "San Francisco International Airport",
+     "id": "SFO"
+    }
+   ],
+   "total_duration": 1498,
+   "price": 2829,
+   "type": "Round trip",
+   "departure_token": "token-7",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2026-12-30 12:22"
+     },
+     "arrival_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 14:14"
+     },
+     "duration": 232,
+     "airplane": "Boeing 737MAX 9 Passenger",
+     "airline": "United",
+     "travel_class": "Economy",
+     "flight_number": "UA 2833",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 190 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2026-12-30 17:05"
+     },
+     "arrival_airport": {
+      "name": "San Francisco International Airport",
+      "id": "SFO",
+      "time": "2026-12-30 18:35"
+     },
+     "duration": 90,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "United",
+     "travel_class": "Economy",
+     "flight_number": "UA 1363",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 72 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    },
+    {
+     "departure_airport": {
+      "name": "San Francisco International Airport",
+      "id": "SFO",
+      "time": "2026-12-30 20:05"
+     },
+     "arrival_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-01 06:20"
+     },
+     "duration": 915,
+     "airplane": "Boeing 787",
+     "airline": "United",
+     "travel_class": "Economy",
+     "flight_number": "UA 829",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 847 kg"
+     ],
+     "overnight": true
+    }
+   ]
+  }
+ ]
+}

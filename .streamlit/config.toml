@@ -1,0 +1,31 @@
+[global]
+disableWidgetStateDuplicationWarning = true
+
+[server]
+showEmailPrompt = false
+disconnectedSessionTTL = 600    # a visitor who switches to another app finds the page as they left it for 10 minutes
+
+[client]
+showErrorDetails = "none"       # a crash never prints addresses or settings on the page
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+baseRadius = "0.5rem"
+paddingTop = "2.5rem"
+
+[theme.light]
+primaryColor = "#1757ac"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f7fa"
+textColor = "#191919"
+borderColor = "#dfe3e8"
+
+[theme.dark]
+primaryColor = "#6aabf1"
+backgroundColor = "#191919"
+secondaryBackgroundColor = "#242526"
+textColor = "#efefef"
+borderColor = "#3a3c3f"

@@ -1,0 +1,305 @@
+{
+ "structuredContent": {
+  "flights": [
+   {
+    "type": "FlightCard",
+    "id": "ORD-MEL-2026-12-30-2027-01-06-trip=DL1143-DL41",
+    "airlines": "Delta Air Lines",
+    "departure": {
+     "airport": "ORD",
+     "dateTime": "2026-12-30T16:00:00-06:00"
+    },
+    "arrival": {
+     "airport": "MEL",
+     "dateTime": "2027-01-01T08:30:00+11:00"
+    },
+    "duration": "23h 30m",
+    "layovers": 1,
+    "price": {
+     "amount": 1941,
+     "currency": "USD",
+     "usdAmount": 1941
+    },
+    "deepLink": "https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=DL1143-DL41",
+    "attributes": [
+     "standard",
+     "one-stop"
+    ],
+    "priceBasis": "from"
+   },
+   {
+    "type": "FlightCard",
+    "id": "ORD-MEL-2026-12-30-2027-01-06-trip=DL2673-DL1649-DL41",
+    "airlines": "Delta Air Lines",
+    "departure": {
+     "airport": "ORD",
+     "dateTime": "2026-12-30T14:30:00-06:00"
+    },
+    "arrival": {
+     "airport": "MEL",
+     "dateTime": "2027-01-01T08:30:00+11:00"
+    },
+    "duration": "25h 0m",
+    "layovers": 2,
+    "price": {
+     "amount": 1946,
+     "currency": "USD",
+     "usdAmount": 1946
+    },
+    "deepLink": "https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=DL2673-DL1649-DL41",
+    "attributes": [
+     "standard",
+     "multi-stop"
+    ],
+    "priceBasis": "from"
+   },
+   {
+    "type": "FlightCard",
+    "id": "ORD-MEL-2026-12-30-2027-01-06-trip=DL2709-DL501-DL41",
+    "airlines": "Delta Air Lines",
+    "departure": {
+     "airport": "ORD",
+     "dateTime": "2026-12-30T14:40:00-06:00"
+    },
+    "arrival": {
+     "airport": "MEL",
+     "dateTime": "2027-01-01T08:30:00+11:00"
+    },
+    "duration": "24h 50m",
+    "layovers": 2,
+    "price": {
+     "amount": 1946,
+     "currency": "USD",
+     "usdAmount": 1946
+    },
+    "deepLink": "https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=DL2709-DL501-DL41",
+    "attributes": [
+     "standard",
+     "multi-stop"
+    ],
+    "priceBasis": "from"
+   },
+   {
+    "type": "FlightCard",
+    "id": "ORD-MEL-2026-12-30-2027-01-06-trip=F93136-F92445-QF12,DL40-DL1143",
+    "airlines": "Frontier Airlines, Qantas",
+    "departure": {
+     "airport": "ORD",
+     "dateTime": "2026-12-30T22:05:00-06:00"
+    },
+    "arrival": {
+     "airport": "MEL",
+     "dateTime": "2027-01-02T06:25:00+11:00"
+    },
+    "duration": "39h 20m",
+    "layovers": 2,
+    "price": {
+     "amount": 2356,
+     "currency": "USD",
+     "usdAmount": 2356
+    },
+    "deepLink": "https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=F93136-F92445-QF12,DL40-DL1143",
+    "attributes": [
+     "virtual-interline",
+     "multi-stop"
+    ],
+    "priceBasis": "separate_tickets",
+    "returnFlight": {
+     "airlines": "Delta Air Lines",
+     "departure": {
+      "airport": "MEL",
+      "dateTime": "2027-01-06T10:40:00+11:00"
+     },
+     "arrival": {
+      "airport": "ORD",
+      "dateTime": "2027-01-06T14:40:00-06:00"
+     },
+     "duration": "21h 0m",
+     "layovers": 1,
+     "attributes": [
+      "standard",
+      "one-stop"
+     ]
+    }
+   },
+   {
+    "type": "FlightCard",
+    "id": "ORD-MEL-2026-12-30-2027-01-06-trip=F92030-F94145-QF12,DL40-DL1143",
+    "airlines": "Frontier Airlines, Qantas",
+    "departure": {
+     "airport": "ORD",
+     "dateTime": "2026-12-30T05:01:00-06:00"
+    },
+    "arrival": {
+     "airport": "MEL",
+     "dateTime": "2027-01-02T06:25:00+11:00"
+    },
+    "duration": "56h 24m",
+    "layovers": 2,
+    "price": {
+     "amount": 2421,
+     "currency": "USD",
+     "usdAmount": 2421
+    },
+    "deepLink": "https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=F92030-F94145-QF12,DL40-DL1143",
+    "attributes": [
+     "virtual-interline",
+     "multi-stop"
+    ],
+    "priceBasis": "separate_tickets",
+    "returnFlight": {
+     "airlines": "Delta Air Lines",
+     "departure": {
+      "airport": "MEL",
+      "dateTime": "2027-01-06T10:40:00+11:00"
+     },
+     "arrival": {
+      "airport": "ORD",
+      "dateTime": "2027-01-06T14:40:00-06:00"
+     },
+     "duration": "21h 0m",
+     "layovers": 1,
+     "attributes": [
+      "standard",
+      "one-stop"
+     ]
+    }
+   },
+   {
+    "type": "FlightCard",
+    "id": "ORD-MEL-2026-12-30-2027-01-06-trip=F91433-QF12,DL40-DL1143",
+    "airlines": "Frontier Airlines, Qantas",
+    "departure": {
+     "airport": "ORD",
+     "dateTime": "2026-12-30T08:42:00-06:00"
+    },
+    "arrival": {
+     "airport": "MEL",
+     "dateTime": "2027-01-01T06:25:00+11:00"
+    },
+    "duration": "28h 43m",
+    "layovers": 1,
+    "price": {
+     "amount": 2429,
+     "currency": "USD",
+     "usdAmount": 2429
+    },
+    "deepLink": "https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=F91433-QF12,DL40-DL1143",
+    "attributes": [
+     "virtual-interline",
+     "one-stop"
+    ],
+    "priceBasis": "separate_tickets",
+    "returnFlight": {
+     "airlines": "Delta Air Lines",
+     "departure": {
+      "airport": "MEL",
+      "dateTime": "2027-01-06T10:40:00+11:00"
+     },
+     "arrival": {
+      "airport": "ORD",
+      "dateTime": "2027-01-06T14:40:00-06:00"
+     },
+     "duration": "21h 0m",
+     "layovers": 1,
+     "attributes": [
+      "standard",
+      "one-stop"
+     ]
+    }
+   },
+   {
+    "type": "FlightCard",
+    "id": "ORD-MEL-2026-12-30-2027-01-06-trip=F93227-F92341-QF12,DL40-DL1143",
+    "airlines": "Frontier Airlines, Qantas",
+    "departure": {
+     "airport": "ORD",
+     "dateTime": "2026-12-30T10:09:00-06:00"
+    },
+    "arrival": {
+     "airport": "MEL",
+     "dateTime": "2027-01-01T06:25:00+11:00"
+    },
+    "duration": "27h 16m",
+    "layovers": 2,
+    "price": {
+     "amount": 2469,
+     "currency": "USD",
+     "usdAmount": 2469
+    },
+    "deepLink": "https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=F93227-F92341-QF12,DL40-DL1143",
+    "attributes": [
+     "virtual-interline",
+     "multi-stop"
+    ],
+    "priceBasis": "separate_tickets",
+    "returnFlight": {
+     "airlines": "Delta Air Lines",
+     "departure": {
+      "airport": "MEL",
+      "dateTime": "2027-01-06T10:40:00+11:00"
+     },
+     "arrival": {
+      "airport": "ORD",
+      "dateTime": "2027-01-06T14:40:00-06:00"
+     },
+     "duration": "21h 0m",
+     "layovers": 1,
+     "attributes": [
+      "standard",
+      "one-stop"
+     ]
+    }
+   },
+   {
+    "type": "FlightCard",
+    "id": "ORD-MEL-2026-12-30-2027-01-06-trip=F91418-F94145-QF12,DL40-DL1143",
+    "airlines": "Frontier Airlines, Qantas",
+    "departure": {
+     "airport": "ORD",
+     "dateTime": "2026-12-30T13:47:00-06:00"
+    },
+    "arrival": {
+     "airport": "MEL",
+     "dateTime": "2027-01-02T06:25:00+11:00"
+    },
+    "duration": "47h 38m",
+    "layovers": 2,
+    "price": {
+     "amount": 2538,
+     "currency": "USD",
+     "usdAmount": 2538
+    },
+    "deepLink": "https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=F91418-F94145-QF12,DL40-DL1143",
+    "attributes": [
+     "virtual-interline",
+     "multi-stop"
+    ],
+    "priceBasis": "separate_tickets",
+    "returnFlight": {
+     "airlines": "Delta Air Lines",
+     "departure": {
+      "airport": "MEL",
+      "dateTime": "2027-01-06T10:40:00+11:00"
+     },
+     "arrival": {
+      "airport": "ORD",
+      "dateTime": "2027-01-06T14:40:00-06:00"
+     },
+     "duration": "21h 0m",
+     "layovers": 1,
+     "attributes": [
+      "standard",
+      "one-stop"
+     ]
+    }
+   }
+  ]
+ },
+ "content": [
+  {
+   "type": "text",
+   "text": "| From $1,941 | 23h 30m | 1 stop | — | Delta Air Lines | Outbound:<br/>ORD → LAX (2026-12-30 16:00:00-06:00 → 2026-12-30 17:47:00-08:00)<br/>Layover in LAX – 4h 23m<br/>LAX → MEL (2026-12-30 22:10:00-08:00 → 2027-01-01 08:30:00+11:00) | [Book](https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=DL1143-DL41) |\n| From $1,946 | 25h | 2 stops | — | Delta Air Lines | Outbound:<br/>ORD → MSP (2026-12-30 14:30:00-06:00 → 2026-12-30 17:25:00-06:00)<br/>Layover in MSP – 1h 8m<br/>MSP → LAX (2026-12-30 18:33:00-06:00 → 2026-12-30 20:40:00-08:00)<br/>Layover in LAX – 1h 30m<br/>LAX → MEL (2026-12-30 22:10:00-08:00 → 2027-01-01 08:30:00+11:00) | [Book](https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=DL2673-DL1649-DL41) |\n| From $1,946 | 24h 50m | 2 stops | — | Delta Air Lines | Outbound:<br/>ORD → ATL (2026-12-30 14:40:00-06:00 → 2026-12-30 17:42:00-05:00)<br/>Layover in ATL – 1h 13m<br/>ATL → LAX (2026-12-30 18:55:00-05:00 → 2026-12-30 20:53:00-08:00)<br/>Layover in LAX – 1h 17m<br/>LAX → MEL (2026-12-30 22:10:00-08:00 → 2027-01-01 08:30:00+11:00) | [Book](https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=DL2709-DL501-DL41) |\n| $2,356 (2 one-way tickets) | Outbound: 39h 20m<br/>Return: 21h | 3 stops | Virtual interline | Frontier Airlines, Qantas, Delta Air Lines | Outbound:<br/>ORD → ORD (2026-12-30 22:05:00-06:00 → 2026-12-31 00:53:00-06:00)<br/>Layover in ORD – 4h 47m<br/>ORD → LAX (2026-12-31 05:40:00-06:00 → 2026-12-31 08:24:00-08:00)<br/>Layover in LAX – 12h 1m<br/>LAX → MEL (2026-12-31 20:25:00-08:00 → 2027-01-02 06:25:00+11:00)<br/><br/>Return:<br/>MEL → LAX (2027-01-06 10:40:00+11:00 → 2027-01-06 05:35:00-08:00)<br/>Layover in LAX – 3h 51m<br/>LAX → ORD (2027-01-06 09:26:00-08:00 → 2027-01-06 14:40:00-06:00) | [Book](https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=F93136-F92445-QF12,DL40-DL1143) |\n| $2,421 (2 one-way tickets) | Outbound: 56h 24m<br/>Return: 21h | 3 stops | Virtual interline | Frontier Airlines, Qantas, Delta Air Lines | Outbound:<br/>ORD → MCO (2026-12-30 05:01:00-06:00 → 2026-12-30 08:24:00-05:00)<br/>Layover in MCO – 10h 4m<br/>MCO → LAX (2026-12-30 18:28:00-05:00 → 2026-12-30 21:02:00-08:00)<br/>Layover in LAX – 23h 23m<br/>LAX → MEL (2026-12-31 20:25:00-08:00 → 2027-01-02 06:25:00+11:00)<br/><br/>Return:<br/>MEL → LAX (2027-01-06 10:40:00+11:00 → 2027-01-06 05:35:00-08:00)<br/>Layover in LAX – 3h 51m<br/>LAX → ORD (2027-01-06 09:26:00-08:00 → 2027-01-06 14:40:00-06:00) | [Book](https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=F92030-F94145-QF12,DL40-DL1143) |\n| $2,429 (2 one-way tickets) | Outbound: 28h 43m<br/>Return: 21h | 2 stops | Virtual interline | Frontier Airlines, Qantas, Delta Air Lines | Outbound:<br/>ORD → LAX (2026-12-30 08:42:00-06:00 → 2026-12-30 10:30:00-08:00)<br/>Layover in LAX – 9h 55m<br/>LAX → MEL (2026-12-30 20:25:00-08:00 → 2027-01-01 06:25:00+11:00)<br/><br/>Return:<br/>MEL → LAX (2027-01-06 10:40:00+11:00 → 2027-01-06 05:35:00-08:00)<br/>Layover in LAX – 3h 51m<br/>LAX → ORD (2027-01-06 09:26:00-08:00 → 2027-01-06 14:40:00-06:00) | [Book](https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=F91433-QF12,DL40-DL1143) |\n| $2,469 (2 one-way tickets) | Outbound: 27h 16m<br/>Return: 21h | 3 stops | Virtual interline | Frontier Airlines, Qantas, Delta Air Lines | Outbound:<br/>ORD → DEN (2026-12-30 10:09:00-06:00 → 2026-12-30 11:57:00-07:00)<br/>Layover in DEN – 2h 34m<br/>DEN → LAX (2026-12-30 14:31:00-07:00 → 2026-12-30 16:04:00-08:00)<br/>Layover in LAX – 4h 21m<br/>LAX → MEL (2026-12-30 20:25:00-08:00 → 2027-01-01 06:25:00+11:00)<br/><br/>Return:<br/>MEL → LAX (2027-01-06 10:40:00+11:00 → 2027-01-06 05:35:00-08:00)<br/>Layover in LAX – 3h 51m<br/>LAX → ORD (2027-01-06 09:26:00-08:00 → 2027-01-06 14:40:00-06:00) | [Book](https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=F93227-F92341-QF12,DL40-DL1143) |\n| $2,538 (2 one-way tickets) | Outbound: 47h 38m<br/>Return: 21h | 3 stops | Virtual interline | Frontier Airlines, Qantas, Delta Air Lines | Outbound:<br/>ORD → MCO (2026-12-30 13:47:00-06:00 → 2026-12-30 17:11:00-05:00)<br/>Layover in MCO – 1h 17m<br/>MCO → LAX (2026-12-30 18:28:00-05:00 → 2026-12-30 21:02:00-08:00)<br/>Layover in LAX – 23h 23m<br/>LAX → MEL (2026-12-31 20:25:00-08:00 → 2027-01-02 06:25:00+11:00)<br/><br/>Return:<br/>MEL → LAX (2027-01-06 10:40:00+11:00 → 2027-01-06 05:35:00-08:00)<br/>Layover in LAX – 3h 51m<br/>LAX → ORD (2027-01-06 09:26:00-08:00 → 2027-01-06 14:40:00-06:00) | [Book](https://skiplagged.com/flights/ORD/MEL/2026-12-30/2027-01-06?utm_source=mcp&utm_medium=ai&utm_campaign=skiplagged_mcp#trip=F91418-F94145-QF12,DL40-DL1143) |"
+  }
+ ]
+}

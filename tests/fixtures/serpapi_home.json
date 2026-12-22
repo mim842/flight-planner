@@ -1,0 +1,483 @@
+{
+ "search_metadata": {
+  "google_flights_url": "https://www.google.com/travel/flights"
+ },
+ "price_insights": {},
+ "best_flights": [
+  {
+   "layovers": [
+    {
+     "duration": 140,
+     "name": "Los Angeles International Airport",
+     "id": "LAX"
+    },
+    {
+     "duration": 95,
+     "name": "Hartsfield-Jackson Atlanta International Airport",
+     "id": "ATL"
+    }
+   ],
+   "total_duration": 1454,
+   "price": 1945,
+   "type": "Round trip",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-06 10:40"
+     },
+     "arrival_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2027-01-06 05:35"
+     },
+     "duration": 835,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 40",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 918 kg"
+     ],
+     "overnight": true
+    },
+    {
+     "departure_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2027-01-06 07:55"
+     },
+     "arrival_airport": {
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "id": "ATL",
+      "time": "2027-01-06 14:55"
+     },
+     "duration": 240,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 782",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 213 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "id": "ATL",
+      "time": "2027-01-06 16:30"
+     },
+     "arrival_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2027-01-06 17:54"
+     },
+     "duration": 144,
+     "airplane": "Airbus A321",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1223",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 146 kg"
+     ]
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "duration": 255,
+     "name": "Los Angeles International Airport",
+     "id": "LAX"
+    },
+    {
+     "duration": 130,
+     "name": "Salt Lake City International Airport",
+     "id": "SLC"
+    }
+   ],
+   "total_duration": 1525,
+   "price": 1945,
+   "type": "Round trip",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-06 10:40"
+     },
+     "arrival_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2027-01-06 05:35"
+     },
+     "duration": 835,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 40",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 918 kg"
+     ],
+     "overnight": true
+    },
+    {
+     "departure_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2027-01-06 09:50"
+     },
+     "arrival_airport": {
+      "name": "Salt Lake City International Airport",
+      "id": "SLC",
+      "time": "2027-01-06 12:50"
+     },
+     "duration": 120,
+     "airplane": "Boeing 737",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1106",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 116 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Salt Lake City International Airport",
+      "id": "SLC",
+      "time": "2027-01-06 15:00"
+     },
+     "arrival_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2027-01-06 19:05"
+     },
+     "duration": 185,
+     "airplane": "Airbus A220-100 Passenger",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1299",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 260 kg"
+     ]
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "duration": 120,
+     "name": "Los Angeles International Airport",
+     "id": "LAX"
+    },
+    {
+     "duration": 267,
+     "name": "Salt Lake City International Airport",
+     "id": "SLC"
+    }
+   ],
+   "total_duration": 1525,
+   "price": 1945,
+   "type": "Round trip",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-06 10:40"
+     },
+     "arrival_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2027-01-06 05:35"
+     },
+     "duration": 835,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 40",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 918 kg"
+     ],
+     "overnight": true
+    },
+    {
+     "departure_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2027-01-06 07:35"
+     },
+     "arrival_airport": {
+      "name": "Salt Lake City International Airport",
+      "id": "SLC",
+      "time": "2027-01-06 10:33"
+     },
+     "duration": 118,
+     "airplane": "Boeing 737",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 2906",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 116 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Salt Lake City International Airport",
+      "id": "SLC",
+      "time": "2027-01-06 15:00"
+     },
+     "arrival_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2027-01-06 19:05"
+     },
+     "duration": 185,
+     "airplane": "Airbus A220-100 Passenger",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1299",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 260 kg"
+     ]
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "duration": 340,
+     "name": "Los Angeles International Airport",
+     "id": "LAX"
+    },
+    {
+     "duration": 45,
+     "name": "Salt Lake City International Airport",
+     "id": "SLC"
+    }
+   ],
+   "total_duration": 1525,
+   "price": 1945,
+   "type": "Round trip",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-06 10:40"
+     },
+     "arrival_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2027-01-06 05:35"
+     },
+     "duration": 835,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 40",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 918 kg"
+     ],
+     "overnight": true
+    },
+    {
+     "departure_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2027-01-06 11:15"
+     },
+     "arrival_airport": {
+      "name": "Salt Lake City International Airport",
+      "id": "SLC",
+      "time": "2027-01-06 14:15"
+     },
+     "duration": 120,
+     "airplane": "Boeing 737",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1194",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 116 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Salt Lake City International Airport",
+      "id": "SLC",
+      "time": "2027-01-06 15:00"
+     },
+     "arrival_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2027-01-06 19:05"
+     },
+     "duration": 185,
+     "airplane": "Airbus A220-100 Passenger",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1299",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 260 kg"
+     ]
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "duration": 140,
+     "name": "Los Angeles International Airport",
+     "id": "LAX"
+    },
+    {
+     "duration": 302,
+     "name": "Hartsfield-Jackson Atlanta International Airport",
+     "id": "ATL"
+    }
+   ],
+   "total_duration": 1659,
+   "price": 1945,
+   "type": "Round trip",
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Melbourne Airport",
+      "id": "MEL",
+      "time": "2027-01-06 10:40"
+     },
+     "arrival_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2027-01-06 05:35"
+     },
+     "duration": 835,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 40",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 918 kg"
+     ],
+     "overnight": true
+    },
+    {
+     "departure_airport": {
+      "name": "Los Angeles International Airport",
+      "id": "LAX",
+      "time": "2027-01-06 07:55"
+     },
+     "arrival_airport": {
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "id": "ATL",
+      "time": "2027-01-06 14:55"
+     },
+     "duration": 240,
+     "airplane": "Airbus A350",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 782",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 213 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "id": "ATL",
+      "time": "2027-01-06 19:57"
+     },
+     "arrival_airport": {
+      "name": "O'Hare International Airport",
+      "id": "ORD",
+      "time": "2027-01-06 21:19"
+     },
+     "duration": 142,
+     "airplane": "Airbus A320",
+     "airline": "Delta",
+     "travel_class": "Economy",
+     "flight_number": "DL 1284",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Free Wi-Fi",
+      "In-seat power & USB outlets",
+      "Live TV",
+      "Carbon emissions estimate: 139 kg"
+     ]
+    }
+   ]
+  }
+ ]
+}
