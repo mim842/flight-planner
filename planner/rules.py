@@ -124,7 +124,7 @@ def stay_problem(trip: Trip, out: Leg, home_day: date) -> str | None:
         if trip.return_earliest and home_day < trip.return_earliest or trip.return_latest and home_day > trip.return_latest:
             return "flies home outside your dates"
         return None
-    length = (home_day - out.arrive.date()).days - 1 if trip.stay_mode == "full_days" else \
+    length = (home_day - out.first_full_day).days if trip.stay_mode == "full_days" else \
         (home_day - out.depart.date()).days
     if length < trip.stay_min:
         return "stay too short"
@@ -197,7 +197,7 @@ def describe(trip: Trip, offer: Offer) -> Result:
         offer=offer,
         per_person=offer.price / trip.seats,
         days=(home_day - out.depart.date()).days if home_day else None,
-        full_days=max(0, (home_day - out.arrive.date()).days - 1) if home_day else None,
+        full_days=max(0, (home_day - out.first_full_day).days) if home_day else None,
         nights=(home_day - out.arrive.date()).days if home_day else None,
         work_days=missed_work(trip, out, home, home_day),
         travel_minutes=sum(leg.minutes for leg in legs),

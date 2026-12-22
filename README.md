@@ -1,5 +1,7 @@
 # Flight planner
 
+**Try it: [flight-trip-planner.streamlit.app](https://flight-trip-planner.streamlit.app)**
+
 Describe a trip or fill in the form. The app checks every date combination that fits, checks each flight against your rules, and writes a day-by-day flight plan with booking links.
 
 It works without any keys and without AI. Both are optional extras.
@@ -90,7 +92,7 @@ The app is ready for [Streamlit Community Cloud](https://share.streamlit.io), wh
    git push -u origin main
    ```
 
-3. On [share.streamlit.io](https://share.streamlit.io) choose **Create app**, then **Yup, I have an app**. Pick the repository, branch `main` and file `app.py`, and choose an address.
+3. On [share.streamlit.io](https://share.streamlit.io) choose **Create app**, then **Yup, I have an app**. Pick the repository, branch `main` and file `app.py`, and choose an address. Under **Advanced settings**, choose Python 3.12, the version this was tested with.
 4. Press **Deploy** and wait a few minutes. If the repository is private, open the app's **Share** menu and choose **Make this app public**.
 
 Changes you push later appear by themselves. The app goes to sleep after 12 hours without visitors, and the next visitor can wake it.

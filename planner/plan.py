@@ -242,7 +242,7 @@ def timeline(trip: Trip, r: Result) -> list[tuple[str, list[Step]]]:
                                  f"{3 if abroad else 2} hours before takeoff"))]
     steps += _leg_steps(out, f"Land in {geo.city(out.end)}")
     if home:
-        first, last = out.arrive.date() + timedelta(days=1), home.depart.date() - timedelta(days=1)
+        first, last = out.first_full_day, home.depart.date() - timedelta(days=1)
         early = home.depart - timedelta(hours=3 if abroad else 2)
         if last >= first:
             n = (last - first).days + 1

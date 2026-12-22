@@ -632,6 +632,15 @@ def test_setting_names_never_reach_the_page():
         assert ai.clean(raw) == want
 
 
+def test_landing_in_the_small_hours_leaves_the_whole_day():
+    home = Leg([seg("Y42", "MEX", "LAX", "2027-01-24T05:30", "2027-01-24T07:35")])
+    for lands, full in (("2027-01-23T00:05", 1), ("2027-01-23T04:59", 1), ("2027-01-23T05:00", 0), ("2027-01-22T23:30", 1)):
+        out = Leg([seg("Y41", "LAX", "MEX", "2027-01-22T18:24", lands)])
+        r = rules.describe(Trip(), offer(300, out, home))
+        assert r.full_days == full, lands
+        assert any("1 full day there: Sat Jan 23" in s.title for _, steps in plan.timeline(Trip(), r) for s in steps) == bool(full), lands
+
+
 def test_trip_tags_become_readable():
     t = melbourne(max_layover_hours=9)
     trips = plan.candidates(t, results_for(t, offer(1000, out=VIA), offer(1300)))

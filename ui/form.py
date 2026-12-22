@@ -158,7 +158,7 @@ def _blackouts() -> None:
 # ---------------------------------------------------------------------- the form
 def render() -> None:
     t: Trip = S.trip
-    title, more = st.columns([3, 2], vertical_alignment="center")
+    title, more = st.columns([2, 3], vertical_alignment="center")
     title.subheader("Your trip", anchor=False)
     with more.container(horizontal=True, horizontal_alignment="right"):
         if name := st.menu_button("Examples", list(examples.trips(S.today)), icon=":material/lightbulb:", type="tertiary",

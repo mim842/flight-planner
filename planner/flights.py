@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import hashlib
 from dataclasses import asdict, dataclass, field
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 
 from . import geo
 
@@ -66,6 +66,11 @@ class Leg:
 
     def __post_init__(self):
         self.segments = [s if isinstance(s, Segment) else Segment(**s) for s in self.segments]
+
+    @property
+    def first_full_day(self) -> date:
+        """The first day you have there from morning to night. Landing in the small hours still leaves you that whole day."""
+        return self.arrive.date() + timedelta(days=0 if self.arrive.hour < 5 else 1)
 
     @property
     def start(self) -> str:
