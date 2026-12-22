@@ -626,6 +626,12 @@ def test_ai_text_with_wrong_facts_is_dropped():
         assert known.keep("Good trip. " + wrong) == "Good trip.", wrong
 
 
+def test_setting_names_never_reach_the_page():
+    for raw, want in (("Nonstop flights only (max_stops = 0).", "Nonstop flights only."), ("I set stay_min to 3.", "I set shortest stay to 3."),
+                      ("Counted as full_days there.", "Counted as full days there."), ("Kept (as you said) the rest.", "Kept (as you said) the rest.")):
+        assert ai.clean(raw) == want
+
+
 def test_trip_tags_become_readable():
     t = melbourne(max_layover_hours=9)
     trips = plan.candidates(t, results_for(t, offer(1000, out=VIA), offer(1300)))

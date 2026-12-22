@@ -431,8 +431,16 @@ def _strings(value, most: int, length: int = 300) -> list[str]:
     return [clean(str(x))[:length] for x in items if isinstance(x, (str, int, float)) and str(x).strip()][:most]
 
 
+_SETTING = re.compile(r"\b[a-z]+(?:_[a-z]+)+\b")
+
+
 def clean(text: str) -> str:
-    """No pictures, links or HTML: AI text could otherwise be used to load or open something unexpected."""
+    """
+    No pictures, links or HTML: AI text could otherwise be used to load or open something unexpected. Setting names such as
+    max_stops are for the AI only, so they're dropped with their brackets, or written the way the form does.
+    """
+    text = re.sub(r"\s*\([^()]*\b[a-z]+_[a-z_]+\b[^()]*\)", "", text)
+    text = _SETTING.sub(lambda m: FIELDS[m[0]].metadata["label"].lower() if m[0] in FIELDS else m[0].replace("_", " "), text)
     text = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", text)
     text = re.sub(r"<[^>]{0,200}>", "", text)
     text = re.sub(r"\b(?:https?://|www\.)\S+", "", text)
